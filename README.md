@@ -1,11 +1,20 @@
 # cse3120-contest-2-fall-2026
 Contest 2 repository for CSE3120, fall 2026 semester. Expansion of Contest 1 project "Terminal Tomb" with new and enhanced features.
 
-### Instructions:
+### Instructions *(ASCII Version):*
 Open the Visual Studio Developer command prompt\
 Navigate to the downloaded directory\
 run the compilation script `compile.bat`\
 If successful, run `TerminalTombPlus.exe`
+
+### Instructions *(Graphical Version):*
+Ensure **32 bit** Raylib is downloaded\
+Default directory is %USERPROFILE%\vcpkg\installed\x86-windows, which assumes it was downloaded with vcpkg\
+You may override this RAYLIB directory\
+Open the Visual Studio Developer Command Prompt\
+Navigate to the downloaded directory\
+run the alternate compilation script `run-graphics.bat`\
+The game should appear in a new window.\
 
 -----
 # Terminal Tomb+
