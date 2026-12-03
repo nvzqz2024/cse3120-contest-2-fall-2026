@@ -14,24 +14,24 @@ If successful, run `TerminalTombPlus.exe`
 **Implementation Details:** Written in MASM
 
 ### Planned Improvements
-- [ ] Restructure into multiple files. Allows for changing small details such as grid layout without touching the main game loop file.
-- [ ] Replace monochrome ASCII art with multicolor to improve readability.
-- [ ] Upon launch, show a visually interesting splash screen. Press a key to begin. This does not need to be colored.
-- [ ] Add a collection of grid layouts for the game to choose from, such as from a `grids.ini` file. This improves replayability.
-- [ ] Upon play, load a random grid layout from grid layout file.
-- [ ] Make zombies wander to differentiate them more from traps
+- [X] Restructure into multiple files. Allows for changing small details such as grid layout without touching the main game loop file.
+- [X] Replace monochrome ASCII art with multicolor to improve readability.
+- [X] Upon launch, show a visually interesting splash screen. Press a key to begin. This does not need to be colored.
+- [X] Add a collection of grid layouts for the game to choose from, such as from a `grids.ini` file. This improves replayability.
+- [X] Upon play, load a random grid layout from grid layout file.
+- [X] Make zombies wander to differentiate them more from traps
 
 ### Stretch Goals (If time permits)
-- [ ] "Layer" system. The first grid does not have an exit, but a "doorway" that takes you to another grid ("Upper Layer"). Grid layer X will have the exit.
-- [ ] Either "Food" or "Potions" can be found that restore health points.
-- [ ] You can store _One_ item (food/potion) for later use. Press `E` to use stored item.
-- [ ] Save highest gold collected as high score.
+- [X] "Layer" system. The first grid does not have an exit, but a "doorway" that takes you to another grid ("Upper Layer"). Grid layer X will have the exit.
+- [X] Either "Food" or "Potions" can be found that restore health points.
+- [X] You can store _One_ item (food/potion) for later use. Press `E` to use stored item.
+- [X] Save highest gold collected as high score.
 
 **Lower Priority:**
-- [ ] Shovel tool. Wall may be made of "Soft Dirt" that can be dug up.
+- [X] Shovel tool. Wall may be made of "Soft Dirt" that can be dug up.
       Spend one move to dig the dirt and create a walkable cell.
       _**Requires**_ zombie movement implemented to be an interesting mechanic. Trade off: Zombies get closer, but you open a walkway.
-- [ ] Weapon system. Use arrow keys to attack the adjacent cell in the selected direction.
+- [X] Weapon system. Use arrow keys to attack the adjacent cell in the selected direction.
 
 ```
 #####..........______.........#####
